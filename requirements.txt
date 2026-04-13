@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+streamlit
+python-dotenv
+plotly
+PyPDF2
+spacy
+fpdf
