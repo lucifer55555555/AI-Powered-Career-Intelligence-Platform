@@ -96,4 +96,4 @@ Visual Output (Plotly, Roadmaps, Predictions)
 This project transforms a simple prediction tool into a comprehensive **Decision Support System**. By integrating Explainable AI and NLP-based resume analysis, it provides students with actionable insights rather than just binary outputs, making it a professional-grade portfolio project.
 
 ---
-Built with ❤️ for Students.
+
